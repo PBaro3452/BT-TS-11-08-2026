@@ -96,3 +96,8 @@ Nest is an MIT-licensed open source project. It can grow thanks to the sponsors 
 ## License
 
 Nest is [MIT licensed](https://github.com/nestjs/nest/blob/master/LICENSE).
+
+## Link Ghi Hinh Youtube
+
+https://youtu.be/BTY7Gvon9lw
+https://youtu.be/FhecXpC8M7o
